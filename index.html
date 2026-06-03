@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Рандомайзер</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Рандомайзер</h1>
+
+        <div class="range">
+            <label>
+                Минимум
+                <input type="number" id="minInput" value="0">
+            </label>
+            <label>
+                Максимум
+                <input type="number" id="maxInput" value="10000">
+            </label>
+        </div>
+
+        <label class="checkbox-row">
+            <input type="checkbox" id="uniqueMode">
+            Учитывать историю (без повторений)
+        </label>
+
+        <div class="result" id="result"></div>
+
+        <button class="generate-btn" id="generateBtn">Сгенерировать</button>
+
+        <section class="history-section">
+            <h2>История</h2>
+            <div class="history-list" id="historyList"></div>
+            <button class="clear-btn" id="clearHistoryBtn">Очистить историю</button>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "name": "randomizer-bot",
+  "private": true,
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0"
+  }
+}
